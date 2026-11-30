@@ -20,7 +20,7 @@ Run `mise tasks` to list all tasks.
 
 ## Stack
 
-- The server uses Go 1.26 with [chi](https://github.com/go-chi/chi) routing.
+- The server uses Go 1.27 with [chi](https://github.com/go-chi/chi) routing.
 - [charmbracelet/log](https://github.com/charmbracelet/log) provides structured
   logging as an `slog` handler.
 - The frontend uses htmx + stdlib `html/template`. The app embeds assets from
